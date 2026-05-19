@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Data Structures and Algorithms/Data Structures and Algorithms.vcxproj" Id="93c319d9-f527-480b-9da5-5c0f6c99d3e8" />
+</Solution>

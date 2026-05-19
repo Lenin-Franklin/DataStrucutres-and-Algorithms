@@ -1,0 +1,7 @@
+Arrays & Strings
+
+Array - contigous block of memory
+int arr[5] = {1,2,3,4,5}
+
+Strings - array with characters using string from STL
+string s = "Hello";
