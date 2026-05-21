@@ -49,6 +49,23 @@ Node* deleteFirst(Node* head) {
 	return head;
 }
 
+Node* deleteLast(Node* head) {
+	if (head == nullptr) return nullptr; // Empty list
+
+	if (head->next == nullptr) { // Only one node in the list
+		delete head;
+		return nullptr;
+	}
+
+	Node* temp = head; // Traverse to the second last node
+	while (temp->next->next != nullptr) temp = temp->next; // temp now points to the second last node
+
+	Node* lastNode = temp->next; // Store the last node to delete it later
+	temp->next = nullptr; // Unlink the last node from the list
+	delete lastNode; // Delete the last node to free memory
+	return head; // Return the head of the modified list
+}
+
 int main() {
 	Node* head = nullptr;
 
